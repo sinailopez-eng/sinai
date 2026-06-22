@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa do Mundo FIFA 2026</title>
+    <style>
+        /* Estilos Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #222;
+            background-color: #f7f9fc;
+        }
+
+        /* Topo da Página */
+        header {
+            background: linear-gradient(135deg, #0d1b2a, #1b263b);
+            color: #fff;
+            padding: 3rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid #e63946;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #a8dadc;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Cartões de Informação */
+        .card {
+            background: #fff;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .card h2 {
+            color: #1b263b;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid #e63946;
+            padding-left: 10px;
+        }
+
+        .card p {
+            margin-bottom: 1rem;
+            color: #4a4a4a;
+            text-align: justify;
+        }
+
+        /* Grid de Países Sedes */
+        .sedes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .pais-box {
+            background-color: #f1faee;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+
+        .pais-box h3 {
+            color: #e63946;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Lista de Destaques */
+        ul {
+            list-style: none;
+        }
+
+        li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        li::before {
+            content: "⚽";
+            margin-right: 10px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #0d1b2a;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+            margin-top: 4rem;
+        }
+
+        /* Ajustes para Celular */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Copa do Mundo 2026</h1>
+        <p>A maior e mais inovadora edição da história do futebol</p>
+    </header>
+
+    <!-- Conteúdo -->
+    <div class="container">
+
+        <!-- Seção 1: O Formato -->
+        <main class="card">
+            <h2>Um Novo Formato Histórico</h2>
+            <p>A Copa do Mundo de 2026 marca uma virada histórica no futebol mundial. Pela primeira vez, o torneio conta com a participação de <strong>48 seleções</strong> (diferente das 32 das edições anteriores), proporcionando a mais nações a chance de disputar o título máximo do esporte.</p>
+            <p>Com essa mudança, o volume de jogos aumentou significativamente, criando um mês inteiro de pura emoção e disputas acirradas em campos norte-americanos.</p>
+        </main>
+
+        <!-- Seção 2: Os Países Sedes -->
+        <section class="card">
+            <h2>Os Três Países Sedes</h2>
+            <p>Pela primeira vez na história, três nações se uniram para organizar e sediar os jogos simultaneamente, dividindo as cidades-sede ao longo de todo o continente:</p>
+            
+            <div class="sedes-grid">
+                <div class="pais-box">
+                    <h3>Estados Unidos</h3>
+                    <p>Recebe a maior quantidade de partidas, incluindo a grande final.</p>
+                </div>
+                <div class="pais-box">
+                    <h3>México</h3>
+                    <p>O tradicional país do futebol faz história ao sediar sua terceira Copa.</p>
+                </div>
+                <div class="pais-box">
+                    <h3>Canadá</h3>
+                    <p>Estreia como anfitrião do torneio masculino com infraestrutura de ponta.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Mudanças Importantes -->
+        <section class="card">
+            <h2>Principais Novidades deste Ano</h2>
+            <ul>
+                <li><strong>Mais Grupos:</strong> A fase inicial foi totalmente reestruturada para acomodar as 48 equipes.</li>
+                <li><strong>Logística Gigante:</strong> Estádios modernos com enorme capacidade de público em fusos horários diferentes.</li>
+                <li><strong>Fase Eliminatória Extra:</strong> Uma nova rodada de mata-mata (dezesseis-avos de final) antes das oitavas de final tradicionais.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 - Central de Informações do Futebol Mundial. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
